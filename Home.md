@@ -4,5 +4,8 @@ ASP links:
 
 [how to update your settings to use the correct npm](http://www.hanselman.com/blog/VisualStudio2015FixingDependenciesNpmNotInstalledFromFseventsWithNodeOnWindows.aspx)
 
+----
 Angular links:
 https://angular-2-training-book.rangle.io/handout/testing/components/async.html
+
+[angular 2 on CORE with Webpack](https://github.com/damienbod/Angular2WebpackVisualStudio)
